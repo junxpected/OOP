@@ -1,0 +1,46 @@
+[
+  {
+    "Id": 1,
+    "Model": "Camry",
+    "Year": 2022,
+    "Price": 26000,
+    "Manufacturer": {
+      "Name": "Toyota",
+      "Country": "\u042F\u043F\u043E\u043D\u0456\u044F",
+      "Founded": 1937
+    }
+  },
+  {
+    "Id": 2,
+    "Model": "Corolla",
+    "Year": 2021,
+    "Price": 22000,
+    "Manufacturer": {
+      "Name": "Toyota",
+      "Country": "\u042F\u043F\u043E\u043D\u0456\u044F",
+      "Founded": 1937
+    }
+  },
+  {
+    "Id": 3,
+    "Model": "X5",
+    "Year": 2023,
+    "Price": 65000,
+    "Manufacturer": {
+      "Name": "BMW",
+      "Country": "\u041D\u0456\u043C\u0435\u0447\u0447\u0438\u043D\u0430",
+      "Founded": 1916
+    }
+  },
+  {
+    "Id": 4,
+    "Model": "Mustang",
+    "Year": 2020,
+    "Price": 35000,
+    "Manufacturer": {
+      "Name": "Ford",
+      "Country": "\u0421\u0428\u0410",
+      "Founded": 1903
+    }
+  }
+]
