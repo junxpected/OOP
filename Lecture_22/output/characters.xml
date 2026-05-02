@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Characters xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GameCharacter>
+    <ID>1</ID>
+    <Name>Shadow</Name>
+    <Class>Thief</Class>
+    <Level>5</Level>
+    <Health>80</Health>
+    <IsAlive>true</IsAlive>
+  </GameCharacter>
+  <GameCharacter>
+    <ID>2</ID>
+    <Name>Guard</Name>
+    <Class>Soldier</Class>
+    <Level>3</Level>
+    <Health>100</Health>
+    <IsAlive>true</IsAlive>
+  </GameCharacter>
+  <GameCharacter>
+    <ID>3</ID>
+    <Name>Boss</Name>
+    <Class>Captain</Class>
+    <Level>10</Level>
+    <Health>0</Health>
+    <IsAlive>false</IsAlive>
+  </GameCharacter>
+</Characters>

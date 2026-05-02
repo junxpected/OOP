@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 1,
+    "Name": "Shadow",
+    "Class": "Thief",
+    "Level": 5,
+    "Health": 80,
+    "IsAlive": true
+  },
+  {
+    "Id": 2,
+    "Name": "Guard",
+    "Class": "Soldier",
+    "Level": 3,
+    "Health": 100,
+    "IsAlive": true
+  },
+  {
+    "Id": 3,
+    "Name": "Boss",
+    "Class": "Captain",
+    "Level": 10,
+    "Health": 0,
+    "IsAlive": false
+  }
+]
